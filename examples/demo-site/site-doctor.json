@@ -1,1 +1,4 @@
-{"base_url": "https://example.com"}
+{
+  "base_url": "https://example.com",
+  "cover_name": "cover.svg"
+}
